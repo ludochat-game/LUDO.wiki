@@ -1,1 +1,8 @@
-Let’s Play Play [ludo chat](https://play.google.com/store/apps/details?id=com.CRE8.LudoChat) with unlimited video calling and audio chat. If you are a game lover and love to chat & video call with your opponent when play game, you will love this 3D gaming app. What are you waiting for? Just download this app and enjoy more fun of [Ludo chat](http://ludochat.com) with video calling, audio chat & 3D background.
+Introduction
+* Ludo is a multi-player board game which originated in India.
+* Nowadays it is played throughout the world and is known by different names. Therefore, different variants exist.
+* It is played by two to four players.
+* In team-play mode, the players who sit diagonally opposite from each other form teams. As per the board, it is usually red-yellow vs. blue-green.
+* The objective of the game is to get all of your coins into the home pocket before your opponent(s).
+
+For more information, see the
