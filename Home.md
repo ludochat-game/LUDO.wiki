@@ -1,8 +1,8 @@
 Introduction
-* Ludo is a multi-player board game which originated in India.
-* Nowadays it is played throughout the world and is known by different names. Therefore, different variants exist.
-* It is played by two to four players.
-* In team-play mode, the players who sit diagonally opposite from each other form teams. As per the board, it is usually red-yellow vs. blue-green.
-* The objective of the game is to get all of your coins into the home pocket before your opponent(s).
 
-For more information, see the
+[Ludo](https://en.wikipedia.org/wiki/Ludo_(board_game)) was a wide source of entertainment for Indians way back before, the kids used to enjoy it as it was easily understandable nothing like as to play chess you must be the mastermind.
+In the '90s most of the kid's Indoor games had ludo in it. But today everyone owns a smartphone and entertainment has several ways now but still, some of us are trying to reintroduce it to our new generation.
+Here comes the [Ludochat](https://play.google.com/store/apps/details?id=com.CRE8.LudoChat) app to rescue the dying fame of ludo. 
+Also, There are Health Benefits of Board Games 
+In the digital world, Board games come back with its popularity these days. However, the research says that most people still love board games as just another entertainment like video games, TV Shows, etc.  It has many benefits related to mental and physical health, social interaction, and early development in our youth. Games like Ludo, Chess, Parcheesi, and others improve our ability to interact with others, critical thinking and decision making, and help us when our mental faculties decline.
+This is one of the primary benefits of playing board games. By this way, you can reduce the risk of cognitive declines, such as that associated with dementia and Alzheimer’s. Engaged minds mean you are exercising it and building it stronger by which lower risks of losing its power. 
